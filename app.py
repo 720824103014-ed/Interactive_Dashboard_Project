@@ -1,0 +1,6 @@
+"""Root entry — convenience wrapper.
+Run:  streamlit run app.py
+"""
+import runpy
+from pathlib import Path
+runpy.run_path(str(Path(__file__).parent / "dashboard" / "app.py"), run_name="__main__")
